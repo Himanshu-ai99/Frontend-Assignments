@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,11 +6,105 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Personal Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0px 2px 5px gray;
+        }
+
+        h2 {
+            color: darkblue;
+            border-bottom: 2px solid lightblue;
+            padding-bottom: 8px;
+        }
+
+        img {
+            border: 3px solid darkblue;
+            border-radius: 50%;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        li {
+            margin: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid gray;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf2f8;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 1px solid lightgray;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            section {
+                padding: 12px;
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 450px;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
-    <!-- Heading -->
     <header>
         <h1>Himanshu Kumar</h1>
         <p>Welcome to my personal portfolio website.</p>
@@ -17,7 +112,6 @@
 
     <hr>
 
-    <!-- About Me -->
     <section>
         <h2>About Me</h2>
 
@@ -31,9 +125,6 @@
         </p>
     </section>
 
-    <hr>
-
-    <!-- Education -->
     <section>
         <h2>Education</h2>
 
@@ -44,9 +135,6 @@
         </ol>
     </section>
 
-    <hr>
-
-    <!-- Skills -->
     <section>
         <h2>Technical Skills</h2>
 
@@ -58,9 +146,6 @@
         </ul>
     </section>
 
-    <hr>
-
-    <!-- Hobbies -->
     <section>
         <h2>Hobbies</h2>
 
@@ -71,9 +156,6 @@
         </ul>
     </section>
 
-    <hr>
-
-    <!-- Academic Details -->
     <section>
         <h2>Academic Details</h2>
 
@@ -110,9 +192,6 @@
         </table>
     </section>
 
-    <hr>
-
-    <!-- Career Goals -->
     <section>
         <h2>Career Goals</h2>
 
@@ -123,22 +202,16 @@
         </p>
     </section>
 
-    <hr>
-
-    <!-- Contact Information -->
     <section>
         <h2>Contact Information</h2>
 
         <p>Email:
-            <a href="kumar2himanshuonline@gmail.com">
+            <a href="mailto:kumar2himanshuonline@gmail.com">
                 kumar2himanshuonline@gmail.com
             </a>
         </p>
     </section>
 
-    <hr>
-
-    <!-- Bonus: Weekly Timetable -->
     <section>
         <h2>Weekly College Timetable</h2>
 
@@ -186,6 +259,6 @@
             </tr>
         </table>
     </section>
-</body>
 
+</body>
 </html>
